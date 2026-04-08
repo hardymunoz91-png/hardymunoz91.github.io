@@ -26,7 +26,6 @@ Incluye:
 - Página de inicio
 - Página de servicios
 - Página de contacto con formulario funcional
-- Botón directo a WhatsApp
 - Simulación de envío de correo automático
 - Panel de administración Django
 
