@@ -1,0 +1,245 @@
+{% extends 'core/base.html' %} {% load static %} {% block title %}HMO | Inicio -
+Consultores y Auditores {% endblock %} {% block content %}
+<div
+  style="
+    background-color: #d9e2ec;
+    padding: 80px 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  "
+>
+  <h1
+    style="
+      color: #1a1a1a;
+      font-size: 2.5rem;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-top: 0;
+    "
+  >
+    Solidez, Transparencia y Control para su empresa
+  </h1>
+  <p
+    style="
+      color: #486581;
+      font-size: 1.3rem;
+      max-width: 800px;
+      margin: 20px auto;
+    "
+  >
+    Consultoría humana y profesional al servicio de personas y empresas.
+  </p>
+  <a
+    href="{% url 'contacto' %}"
+    style="
+      display: inline-block;
+      margin-top: 30px;
+      padding: 15px 30px;
+      background-color: #1a1a1a;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    "
+    >Solicite Evaluación Gratuita</a
+  >
+</div>
+
+<div style="margin-bottom: 60px">
+  <h2
+    style="
+      text-align: center;
+      text-transform: uppercase;
+      color: #1a1a1a;
+      margin-bottom: 40px;
+    "
+  >
+    Por Qué Elegir HMO Consultores
+  </h2>
+  <div
+    style="
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      text-align: center;
+    "
+  >
+    <div
+      class="card-hmo"
+      style="
+        border: 1px solid #eee;
+        padding: 30px;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s;
+      "
+    >
+      <div style="font-size: 3rem; color: #486581; margin-bottom: 15px">🔍</div>
+      <h3 style="color: #1a1a1a">Foco en MiPymes</h3>
+      <p style="color: #666; font-size: 0.95rem">
+        Entendemos profundamente el ecosistema emprendedor y sus desafíos
+        específicos.
+      </p>
+    </div>
+    <div
+      class="card-hmo"
+      style="
+        border: 1px solid #eee;
+        padding: 30px;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s;
+      "
+    >
+      <div style="font-size: 3rem; color: #486581; margin-bottom: 15px">⚖️</div>
+      <h3 style="color: #1a1a1a">Cumplimiento tributario</h3>
+      <p style="color: #666; font-size: 0.95rem">
+        Garantizamos transparencia y confianza para el correcto cumplimiento de
+        la normativa tributaria del SII.
+      </p>
+    </div>
+    <div
+      class="card-hmo"
+      style="
+        border: 1px solid #eee;
+        padding: 30px;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s;
+      "
+    >
+      <div style="font-size: 3rem; color: #486581; margin-bottom: 15px">🛡️</div>
+      <h3 style="color: #1a1a1a">Control y Seguridad</h3>
+      <p style="color: #666; font-size: 0.95rem">
+        Implementamos auditoría y control interno para proteger su activo más
+        valioso.
+      </p>
+    </div>
+  </div>
+</div>
+
+<div style="background-color: #d9e2ec; padding: 60px 20px; border-radius: 8px">
+  <h2
+    style="
+      text-align: center;
+      text-transform: uppercase;
+      color: #1a1a1a;
+      margin-bottom: 40px;
+    "
+  >
+    Acompañamos su crecimiento, paso a paso
+  </h2>
+  <div style="display: flex; gap: 20px; max-width: 1000px; margin: 0 auto">
+    <div style="flex: 1; text-align: center">
+      <div
+        style="
+          background: white;
+          border: 2px solid #486581;
+          color: #486581;
+          width: 60px;
+          height: 60px;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 1.5rem;
+          font-weight: bold;
+          margin: 0 auto 15px;
+        "
+      >
+        1
+      </div>
+      <h4>Creación y Constitución de empresas</h4>
+      <p style="font-size: 0.9rem; color: #555">
+        Creación y constitución legal de empresas e inicio de actividades ante
+        el SII.
+      </p>
+    </div>
+    <div style="flex: 1; text-align: center">
+      <div
+        style="
+          background: white;
+          border: 2px solid #486581;
+          color: #486581;
+          width: 60px;
+          height: 60px;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 1.5rem;
+          font-weight: bold;
+          margin: 0 auto 15px;
+        "
+      >
+        2
+      </div>
+      <h4>Gestión tributaria Mensual</h4>
+      <p style="font-size: 0.9rem; color: #555">Contabilidad, IVA y otros.</p>
+    </div>
+    <div style="flex: 1; text-align: center">
+      <div
+        style="
+          background: white;
+          border: 2px solid #486581;
+          color: #486581;
+          width: 60px;
+          height: 60px;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 1.5rem;
+          font-weight: bold;
+          margin: 0 auto 15px;
+        "
+      >
+        3
+      </div>
+      <h4>Operación renta F-22 empresas y personas</h4>
+      <p style="font-size: 0.9rem; color: #555">
+        Declaración de Renta y revisión de estados financieros.
+      </p>
+    </div>
+    <div style="flex: 1; text-align: center">
+      <div
+        style="
+          background: white;
+          border: 2px solid #486581;
+          color: #486581;
+          width: 60px;
+          height: 60px;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 1.5rem;
+          font-weight: bold;
+          margin: 0 auto 15px;
+        "
+      >
+        4
+      </div>
+      <h4>Auditoría y Control Interno</h4>
+      <p style="font-size: 0.9rem; color: #555">
+        Evaluación de control interno para la toma de decisiones y el resguardo
+        de sus activos.
+      </p>
+    </div>
+  </div>
+</div>
+
+<style>
+  .card-hmo:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1) !important;
+  }
+</style>
+{% endblock %}

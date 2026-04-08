@@ -1,0 +1,82 @@
+{% extends 'core/base.html' %} {% load static %} {% block content %}
+<div class="servicios-header" style="text-align: center; margin-bottom: 40px">
+  <h2 style="text-transform: uppercase; letter-spacing: 2px">
+    Nuestros Servicios
+  </h2>
+  <p style="color: #666; font-style: italic">
+    Soluciones integrales en contabilidad, auditoría y gestión tributaria para
+    personas y empresas.
+  </p>
+</div>
+
+<div
+  class="servicios-grid"
+  style="
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+  "
+>
+  {% for servicio in servicios %}
+  <div
+    class="servicio-card"
+    style="
+      border-left: 5px solid #1a1a1a;
+      padding: 20px;
+      background: #fff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s;
+    "
+  >
+    <h3 style="margin-top: 0; color: #1a1a1a">{{ servicio }}</h3>
+    <p style="font-size: 0.95rem; color: #555">
+      Ofrecemos asesoría experta personalizada para asegurar el cumplimiento
+      normativo y el crecimiento de su negocio.
+    </p>
+    <hr style="border: 0; border-top: 1px solid #eee; margin: 15px 0" />
+    <span style="font-size: 0.8rem; font-weight: bold; color: #888"
+      >HMO Consultores y Auditores</span
+    >
+  </div>
+  {% empty %}
+  <p>Potenciamos su empresa desde el Control Interno</p>
+  {% endfor %}
+</div>
+
+<div
+  style="
+    margin-top: 50px;
+    background: #1a1a1a;
+    color: white;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+  "
+>
+  <h3>¿Necesita una auditoría detallada o asesoría específica?</h3>
+  <p>Agende una evaluación gratuita con nosotros hoy mismo.</p>
+  <a
+    href="{% url 'contacto' %}"
+    style="
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 25px;
+      background: white;
+      color: #1a1a1a;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 4px;
+      text-transform: uppercase;
+    "
+  >
+    Solicitar Información
+  </a>
+</div>
+
+<style>
+  .servicio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+  }
+</style>
+{% endblock %}

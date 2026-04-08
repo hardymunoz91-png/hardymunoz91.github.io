@@ -1,0 +1,134 @@
+{% load static %}
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="{% static 'core/css/styles.css' %}" />
+    <title>{% block title %}HMO Consultores y Auditores{% endblock %}</title>
+  </head>
+  <body
+    style="
+      margin: 0;
+      font-family: &quot;Segoe UI&quot;, Arial, sans-serif;
+      background-color: #ffffff;
+      color: #333;
+      line-height: 1.6;
+    "
+  >
+    <nav
+      style="
+        background-color: #1a1a1a;
+        padding: 15px 0;
+        border-bottom: 4px solid #486581;
+      "
+    >
+      <div
+        style="
+          max-width: 1200px;
+          margin: 0 auto;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 0 20px;
+        "
+      >
+        <a
+          href="{% url 'home' %}"
+          style="
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.4rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+          "
+        >
+          <span
+            style="border: 2px solid white; padding: 2px 6px; margin-right: 5px"
+            >HMO</span
+          >
+          CONSULTORES Y AUDITORES
+        </a>
+        <div style="display: flex; gap: 20px">
+          <a href="{% url 'home' %}" class="nav-link">Inicio</a>
+          <a href="{% url 'servicios' %}" class="nav-link">Servicios</a>
+          <a
+            href="{% url 'contacto' %}"
+            style="
+              color: #1a1a1a;
+              background-color: white;
+              padding: 8px 15px;
+              text-decoration: none;
+              font-weight: bold;
+              border-radius: 4px;
+              font-size: 0.9rem;
+            "
+            >Agendar Evaluación</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <div style="max-width: 1200px; margin: 0 auto; padding: 20px">
+      {% block content %} {% endblock %}
+    </div>
+
+    <footer
+      style="
+        background-color: #1a1a1a;
+        color: white;
+        padding: 50px 0;
+        margin-top: 60px;
+        border-top: 4px solid #486581;
+      "
+    >
+      <div
+        style="
+          max-width: 1200px;
+          margin: 0 auto;
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 30px;
+          padding: 0 20px;
+        "
+      >
+        <div>
+          <h3>HMO Consultores</h3>
+          <p style="color: #bbb; font-size: 0.9rem">
+            Hardy Muñoz Oyarzún, Contador Auditor.<br />Especialista en
+            consultorías de personas y empresas.
+          </p>
+        </div>
+        <div style="text-align: center">
+          <h4>Contáctenos</h4>
+          <p>📞 +56 9 6857 8706<br />✉ mipymeaustral@gmail.com</p>
+        </div>
+      </div>
+      <div
+        style="
+          text-align: center;
+          margin-top: 30px;
+          color: #777;
+          font-size: 0.8rem;
+        "
+      >
+        © 2026 HMO Consultores y Auditores | Consultoría MiPyme Austral
+      </div>
+    </footer>
+
+    <style>
+      .nav-link {
+        color: #ddd;
+        text-decoration: none;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        font-weight: bold;
+        transition: color 0.3s;
+      }
+      .nav-link:hover {
+        color: #486581; /* Azul HMO al pasar el mouse */
+      }
+    </style>
+  </body>
+</html>

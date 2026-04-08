@@ -1,0 +1,33 @@
+{% extends 'core/base.html' %} {% load static %} {% block content %}
+
+<h2>Agenda tu evaluación gratuita</h2>
+
+<p>Completa tus datos y te contactaremos.</p>
+
+{% if exito %}
+<p style="color: green">✔ Mensaje enviado correctamente</p>
+{% endif %}
+
+<form method="POST">
+  {% csrf_token %}
+
+  <input
+    type="text"
+    name="nombre"
+    placeholder="Nombre completo"
+    required
+  /><br /><br />
+  <input
+    type="email"
+    name="email"
+    placeholder="Correo electrónico"
+    required
+  /><br /><br />
+  <input type="text" name="telefono" placeholder="Teléfono" /><br /><br />
+  <textarea name="mensaje" placeholder="Mensaje de contacto"></textarea
+  ><br /><br />
+
+  <button type="submit">Enviar</button>
+</form>
+
+{% endblock %}
